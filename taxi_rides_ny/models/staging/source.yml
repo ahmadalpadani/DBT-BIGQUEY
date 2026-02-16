@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw_data
+    description: "raw data for NY taxi"
+    database: ammar-zoomcamp
+    schema: taxi_rides_ny
+    tables:
+      - name: yellow_tripdata
+      - name: green_tripdata
