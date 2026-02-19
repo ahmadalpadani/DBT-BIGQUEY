@@ -1,7 +1,7 @@
 version: 2
 
 sources:
-  - name: raw_data
+  - name: taxi_rides_ny
     description: "raw data for NY taxi"
     database: ammar-zoomcamp
     schema: taxi_rides_ny
